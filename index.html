@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Agency</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+
+        .hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)),
+                url('src/photo.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .feature-box {
+            background: linear-gradient(#f1f7ed, #f1f7ed) padding-box,
+                linear-gradient(to bottom, #7CA982, #c2a83e 45%, transparent 90%) border-box;
+        }
+
+        .divider {
+            height: 3px;
+            background: linear-gradient(to right, transparent, #e0e0e0, transparent);
+        }
+    </style>
+</head>
+
+<body class="bg-[#f1f7ed] text-gray-800">
+
+    
+
+    <nav class="bg-[#7CA982] text-white fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-8">
+                <a href="#" class="text-2xl font-bold tracking-tight">Travel</a>
+
+                <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                    <a href="#" class="hover:text-white/80 transition">Home</a>
+                    <a href="#" class="hover:text-white/80 transition">Über uns</a>
+                    <a href="#" class="hover:text-white/80 transition">Reisen</a>
+                    <a href="#" class="hover:text-white/80 transition">Kontakt</a>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6 text-sm">
+                <a href="tel:+49123456789" class="flex items-center gap-1.5 hover:text-white/80 transition">
+                    📞 <span class="hidden sm:inline">+49 123 456789</span>
+                </a>
+                <a href="mailto:info@travelagency.de" class="flex items-center gap-1.5 hover:text-white/80 transition">
+                    ✉️ <span class="hidden sm:inline">info@travelagency.de</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+
+    <header class="hero h-screen flex items-center justify-center text-white pt-16">
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <h1 class="text-5xl md:text-6xl font-bold leading-tight tracking-tight mb-6">
+                Entdecke die Welt<br>mit uns
+            </h1>
+            <p class="text-lg md:text-xl max-w-xl mx-auto opacity-95">
+                Dein Abenteuer beginnt hier. Einzigartige Reisen, unvergessliche Erlebnisse.
+            </p>
+            <div class="mt-10">
+                <a href="#"
+                    class="inline-block bg-white text-[#243E36] font-semibold px-8 py-4 rounded-2xl hover:bg-amber-300 transition text-lg">
+                    Jetzt Reise finden →
+                </a>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="max-w-7xl mx-auto px-6 py-12">
+
+
+        <section class="py-20">
+            <div class="feature-box border-4 border-transparent rounded-3xl p-10 md:p-16">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-4xl font-bold text-[#243E36] mb-6">Lorem, ipsum.</h2>
+                        <p class="text-lg leading-relaxed text-gray-700 mb-8">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptates.
+                        </p>
+                        <a href="#"
+                            class="inline-flex items-center gap-2 font-semibold text-[#7CA982] hover:text-[#c2a83e] transition">
+                            Mehr erfahren →
+                        </a>
+                    </div>
+                    <div class="flex justify-center">
+                        <div
+                            class="w-52 h-52 bg-white/90 backdrop-blur-sm shadow-2xl flex items-center justify-center text-8xl rounded-full">
+                            📍
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <div class="divider w-11/12 mx-auto my-12"></div>
+
+
+        <section class="py-20">
+            <div class="feature-box border-4 border-transparent rounded-3xl p-10 md:p-16">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 md:order-2">
+                        <h2 class="text-4xl font-bold text-[#243E36] mb-6">Lorem, ipsum dolor.</h2>
+                        <p class="text-lg leading-relaxed text-gray-700 mb-8">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur commodi accusamus quas esse
+                            voluptatum
+                            corporis a placeat explicabo pariatur qui...
+                        </p>
+                        <a href="#"
+                            class="inline-flex items-center gap-2 font-semibold text-[#7CA982] hover:text-[#c2a83e] transition">
+                            Mehr darüber →
+                        </a>
+                    </div>
+
+                    <div class="flex justify-center order-1 md:order-1">
+                        <div
+                            class="w-52 h-52 bg-white/90 backdrop-blur-sm shadow-2xl flex items-center justify-center text-8xl rounded-full">
+                            🌍
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <div class="divider w-11/12 mx-auto my-12"></div>
+
+
+        <section class="py-20">
+            <div class="feature-box border-4 border-transparent rounded-3xl p-10 md:p-16">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-4xl font-bold text-[#243E36] mb-6">Lorem ipsum dolor.</h2>
+                        <p class="text-lg leading-relaxed text-gray-700 mb-8">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        </p>
+                        <a href="#"
+                            class="inline-flex items-center gap-2 font-semibold text-[#7CA982] hover:text-[#c2a83e] transition">
+                            App herunterladen →
+                        </a>
+                    </div>
+                    <div class="flex justify-center">
+                        <div
+                            class="w-52 h-52 bg-white/90 backdrop-blur-sm shadow-2xl flex items-center justify-center text-8xl rounded-full">
+                            📱
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider w-11/12 mx-auto my-12"></div>
+
+       
+
+        <section class="py-16">
+            <div class="max-w-5xl mx-auto">
+                <img src="https://miro.medium.com/v2/0*ABlWuKQ0fei7_6ki" alt="Tokyo street scene"
+                    class="w-full rounded-3xl shadow-2xl">
+                <p class="text-center text-[#243E36] mt-6 text-sm max-w-md mx-auto">
+                    Geschäftsstraßen von Tokyo<br>
+                    <span class="opacity-70">Foto: Unbekannt</span>
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <footer class="bg-[#243E36] text-white py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <p class="text-sm opacity-80">
+                    &copy; 2026 Travel Agency. Alle Rechte vorbehalten.
+                </p>
+
+                <div class="flex items-center gap-8">
+                    <a href="#" target="_blank" class="hover:scale-110 transition-transform">
+                        <img src="src/facebook.png" alt="Facebook" class="w-7 h-7">
+                    </a>
+                    <a href="#" target="_blank" class="hover:scale-110 transition-transform">
+                        <img src="src/instagram.png" alt="Instagram" class="w-7 h-7">
+                    </a>
+                    <a href="#" target="_blank" class="hover:scale-110 transition-transform">
+                        <img src="src/twitter.png" alt="Twitter" class="w-7 h-7">
+                    </a>
+                    <a href="#" target="_blank" class="hover:scale-110 transition-transform">
+                        <img src="src/youtube.png" alt="YouTube" class="w-8 h-6">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
